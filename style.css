@@ -184,13 +184,25 @@ section{
     margin-top: 1.5rem;
 }
 
+.technologies-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2rem;
+    padding: 0 10%;
+}
+
 .technologies-container article{
     display: flex;
-    margin-left: 400px;
     margin-top: 30px;
     margin-bottom: 20px;
     align-items: center;
     gap: 1rem;
+    width: 180px;
+    justify-self: center;
+}
+
+.technologies-container article:last-child:nth-child(odd){
+    grid-column: 1 / -1;
 }
 
 .technologies-container img{
