@@ -75,13 +75,16 @@ section{
 
 .hero_pic-container{
     display: flex;
-    height: 500px;
-    width: 500px;
+    height: 570px;
+    width: 450px;
     margin: auto 0;
 }
 
 .hero_pic-container img{
     border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .hero_section-info{
@@ -298,6 +301,9 @@ section{
     border-radius: 1rem;
     width: 400px;
     height: 200px;
+    min-width: 400px;
+    flex-shrink: 0;
+    object-fit: cover;
     margin-bottom: 3rem;
 }
 
@@ -364,4 +370,321 @@ footer h4{
     display: flex;
     justify-content: center;
     gap: 2rem;
+}
+
+/* Responsive - Tablet */
+
+@media (max-width: 1100px){
+    nav{
+        height: auto;
+        padding: 1.5rem 0;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .logo a{
+        font-size: 1.6rem;
+    }
+
+    .nav-buttons{
+        gap: 2rem;
+        font-size: 1.05rem;
+    }
+
+    section{
+        margin: 0 3rem;
+    }
+
+    #hero-section{
+        height: auto;
+        gap: 2rem;
+        padding: 2rem 0 4rem;
+    }
+
+    .hero_pic-container{
+        width: 320px;
+        height: 405px;
+        flex-shrink: 0;
+    }
+
+    .hero_pic-container img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .hero_title{
+        font-size: 3rem;
+    }
+
+    .hero_section_info_p1,
+    .hero_section_info_p2{
+        font-size: 1.5rem;
+    }
+
+    .about-container{
+        gap: 2.5rem;
+    }
+
+    .about_pic-container img{
+        width: 320px;
+        height: 320px;
+    }
+
+    .arrow{
+        right: 0;
+    }
+
+    .technologies-container{
+        padding: 0 4%;
+    }
+
+    .logos:before,
+    .logos:after{
+        width: 100px;
+    }
+
+    .article-container{
+        gap: 30px;
+    }
+
+    footer{
+        height: auto;
+        margin: 0 3rem;
+        padding-bottom: 1rem;
+    }
+}
+
+/* Responsive - Mobile */
+
+@media (max-width: 768px){
+    nav{
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.75rem;
+        padding: 1rem 0;
+    }
+
+    .logo a{
+        font-size: 1.5rem;
+    }
+
+    .nav-buttons{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1rem;
+        font-size: 0.95rem;
+        padding: 0 0.75rem;
+    }
+
+    section{
+        margin: 0 0.75rem;
+        padding-top: 1.5rem;
+        height: auto;
+        min-height: 0;
+    }
+
+    /* Hero */
+
+    #hero-section{
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 1rem 0 2.5rem;
+    }
+
+    .hero_pic-container{
+        width: 200px;
+        height: 253px;
+        margin: 0;
+    }
+
+    .hero_title{
+        font-size: 2.2rem;
+    }
+
+    .hero_section_info_p1{
+        font-size: 1.2rem;
+    }
+
+    .hero_section_info_p2{
+        font-size: 1.05rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .hero_social_container{
+        margin-top: 0.5rem;
+        gap: 1.25rem;
+    }
+
+    .hero_icon{
+        height: 1.7rem;
+        width: 1.7rem;
+    }
+
+    /* About */
+
+    #about-section{
+        padding-bottom: 2rem;
+    }
+
+    .about-title{
+        margin-bottom: 1.5rem;
+    }
+
+    .about-container{
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .about_pic-container img{
+        width: 220px;
+        height: 220px;
+    }
+
+    .about_details-container{
+        padding: 0 0.5rem;
+        text-align: center;
+        line-height: 1.6rem;
+    }
+
+    .details-container p{
+        font-size: 0.95rem;
+    }
+
+    .arrow{
+        right: 0.75rem;
+        bottom: 0.75rem;
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+
+    /* Technologies */
+
+    #technologies-section{
+        padding-bottom: 2.5rem;
+    }
+
+    .technology-sub-title{
+        font-size: 1rem;
+        margin-top: 1rem;
+        padding: 0 0.75rem;
+        text-align: center;
+    }
+
+    .technologies-container{
+        column-gap: 0.5rem;
+        padding: 0 0.5rem;
+    }
+
+    .technologies-container article{
+        width: 100%;
+        justify-self: stretch;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .technologies-container article h3{
+        font-size: 0.95rem;
+    }
+
+    .technologies-container img{
+        height: 26px;
+        width: 26px;
+        flex-shrink: 0;
+    }
+
+    .logos{
+        padding: 12px 0;
+    }
+
+    .logos:before,
+    .logos:after{
+        width: 50px;
+    }
+
+    .logos-slide img{
+        height: 55px;
+        margin: 0 16px;
+    }
+
+    /* Projects */
+
+    #projects-section{
+        padding-bottom: 2rem;
+    }
+
+    .projects-sub-title{
+        display: block;
+        font-size: 1rem;
+        line-height: 1.6rem;
+        margin: 1rem 0.5rem;
+        text-align: center;
+    }
+
+    .projects-container{
+        margin: 0 0.75rem;
+    }
+
+    .article-container{
+        flex-direction: column;
+        gap: 0.75rem;
+        margin-bottom: 2rem;
+    }
+
+    .project-img{
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        margin-bottom: 0;
+    }
+
+    .project-title{
+        display: block;
+        font-size: 1.25rem;
+        margin-top: 0;
+        text-align: left;
+    }
+
+    .project-sub-title{
+        display: block;
+        font-size: 0.95rem;
+        line-height: 1.5rem;
+        text-align: left;
+    }
+
+    /* Certificate */
+
+    #certificate-section{
+        max-height: none;
+        padding-bottom: 2.5rem;
+    }
+
+    #certificate-section .hero_title{
+        font-size: 2.2rem;
+    }
+
+    .certificate-button{
+        padding: 14px 20px;
+        font-size: 0.95rem;
+        margin-top: 0.5rem;
+    }
+
+    /* Footer */
+
+    footer{
+        height: auto;
+        margin: 0 0.75rem;
+        padding: 0.75rem 0 1.25rem;
+    }
+
+    footer h4{
+        font-size: 1.1rem;
+    }
+
+    .nav-contacts{
+        gap: 1.5rem;
+    }
 }
