@@ -105,6 +105,23 @@ section{
     text-align: center;
     font-size: 2rem;
     margin-bottom: 1rem;
+    min-height: 1.5em;
+}
+
+.role-cursor{
+    display: inline-block;
+    width: 2px;
+    height: 1em;
+    margin-left: 3px;
+    vertical-align: middle;
+    background-color: rgb(85, 85, 85);
+    animation: role-blink 0.8s steps(1) infinite;
+}
+
+@keyframes role-blink{
+    50%{
+        opacity: 0;
+    }
 }
 
 .hero_title{
@@ -145,13 +162,6 @@ section{
     margin-bottom: 5vh;
 }
 
-.about_pic-container img{
-    height: 400px;
-    width: 400px;
-    margin: auto 0;
-    border-radius: 2rem;
-}
-
 .about-container{
     display: flex;
     justify-content: center;
@@ -162,6 +172,18 @@ section{
 .about_details-container{
     font-weight: 600;
     line-height: 2rem;
+    max-width: 900px;
+}
+
+.about-points{
+    margin-top: 1.5rem;
+    padding-left: 1.5rem;
+    text-align: left;
+    color: rgb(85, 85, 85);
+}
+
+.about-points li{
+    margin-bottom: 0.5rem;
 }
 
 .arrow{
@@ -224,7 +246,7 @@ section{
 }
 
 .logos{
-    background: white;
+    background: #f2f2f2;
     padding: 20px 0;
     overflow: hidden;
     white-space: nowrap;
@@ -426,11 +448,6 @@ footer h4{
         gap: 2.5rem;
     }
 
-    .about_pic-container img{
-        width: 320px;
-        height: 320px;
-    }
-
     .arrow{
         right: 0;
     }
@@ -537,15 +554,14 @@ footer h4{
         gap: 1.5rem;
     }
 
-    .about_pic-container img{
-        width: 220px;
-        height: 220px;
-    }
-
     .about_details-container{
         padding: 0 0.5rem;
         text-align: center;
         line-height: 1.6rem;
+    }
+
+    .about-points{
+        padding-left: 1.25rem;
     }
 
     .details-container p{
